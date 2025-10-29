@@ -1,0 +1,30 @@
+### Gradle ###
+.gradle/
+build/
+out/
+
+### Java ###
+*.class
+*.jar
+*.war
+*.ear
+
+### IDEs ###
+.idea/
+.vscode/
+*.iml
+
+### OS ###
+.DS_Store
+Thumbs.db
+
+### Logs ###
+*.log
+
+### Environment variables / secrets ###
+.env
+.env.*
+
+### Others ###
+/tmp/
+.keystore
